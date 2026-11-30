@@ -9947,5 +9947,1527 @@
    }
   ],
   "fonte": "Aula VAT2 · Adenomiose (slides de diagnóstico por imagem e histeroscopia) e Livro Williams · Ginecologia, Cap. 2 e 9"
+ },
+ "INFERT-PROVA03": {
+  "titulo": "Infertilidade Conjugal — Análise seminal e espermograma pela OMS",
+  "topicos": [
+   {
+    "rotulo": "Critérios de normalidade (OMS 5ª ed.)",
+    "texto": "Os parâmetros seminais de referência estabelecem volume ejaculado **≥ 1,5 mL** e concentração mínima de **≥ 15 milhões/mL** (ou **≥ 39 milhões** no total do ejaculado).",
+    "sub": []
+   },
+   {
+    "rotulo": "Motilidade espermática",
+    "texto": "A motilidade normal exige **≥ 32%** de espermatozoides com progressão móvel linear (**tipo A + tipo B**, ou progressivos rápidos e lentos). A taxa inferior define **astenozoospermia**.",
+    "sub": []
+   },
+   {
+    "rotulo": "Morfologia estrita de Kruger",
+    "texto": "Pelo critério estrito de avaliação morfológica, o limite inferior de normalidade é de **≥ 4%** de formas ovais perfeitas. Índices inferiores a 4% caracterizam **teratozoospermia**.",
+    "sub": []
+   },
+   {
+    "rotulo": "Diagnósticos combinados",
+    "texto": "Quando a concentração espermática está preservada, mas há redução concomitante da motilidade progressiva e da morfologia típica, firma-se o diagnóstico de **astenoteratozoospermia**.",
+    "sub": []
+   }
+  ],
+  "distratores": [
+   {
+    "frase": "A motilidade não progressiva (tipo C) entra no somatório dos espermatozoides funcionais para descartar astenozoospermia.",
+    "porque": "Apenas os espermatozoides com motilidade progressiva (classes A e B, com meta ≥ 32%) são computados para afastar astenozoospermia; os de classe C possuem apenas batimento in situ."
+   },
+   {
+    "frase": "Pelo critério estrito de Kruger adotado pela OMS, a teratozoospermia é diagnosticada apenas quando as formas normais forem inferiores a 14%.",
+    "porque": "O corte de 14% pertencia a diretrizes antigas; o manual da OMS (5ª edição) padronizou o ponto de corte da morfologia estrita de Kruger em 4%."
+   },
+   {
+    "frase": "Uma concentração espermática de 22 milhões/mL com volume normal descarta fator masculino de infertilidade.",
+    "porque": "A concentração adequada exclui apenas oligozoospermia, sendo imperativo analisar parâmetros funcionais de motilidade e morfologia estrita."
+   }
+  ],
+  "fonte": "Aula VAT2 · Infertilidade conjugal / Berek & Novak · Tratado de Ginecologia, Cap. 32"
+ },
+ "UTERO-PROVA02": {
+  "titulo": "Leiomiomatose Uterina — Classificação FIGO dos miomas subserosos",
+  "topicos": [
+   {
+    "rotulo": "Definição de mioma subseroso",
+    "texto": "Corresponde ao leiomioma cuja massa cresce em direção à superfície externa do útero, distorcendo o contorno da **serosa peritoneal**.",
+    "sub": []
+   },
+   {
+    "rotulo": "Subdivisão subserosa (FIGO 5 a 7)",
+    "texto": "A categorização baseia-se na extensão do miométrio residual e na presença de pedículo de sustentação.",
+    "sub": [
+     {
+      "rotulo": "FIGO 5",
+      "texto": "Mioma subseroso que possui **pelo menos 50% de componente intramural** dentro da parede uterina.",
+      "sub": []
+     },
+     {
+      "rotulo": "FIGO 6",
+      "texto": "Mioma subseroso séssil que possui **menos de 50% de componente intramural**, sendo predominantemente exofítico.",
+      "sub": []
+     },
+     {
+      "rotulo": "FIGO 7",
+      "texto": "Mioma subseroso **pediculado**, unido ao útero exclusivamente por uma haste vascular e conjuntiva.",
+      "sub": []
+     }
+    ]
+   },
+   {
+    "rotulo": "Comportamento clínico",
+    "texto": "Miomas subserosos (5 a 7) não alteram diretamente a cavidade endometrial, manifestando-se clinicamente por **efeito de massa**, sensação de peso e compressão de órgãos adjacentes.",
+    "sub": []
+   }
+  ],
+  "distratores": [
+   {
+    "frase": "O mioma FIGO 6 é caracterizado por ser pediculado e flutuar livremente na cavidade pélvica.",
+    "porque": "O mioma pediculado é restrito ao tipo FIGO 7; o FIGO 6 é séssil e mantém inserção miometrial rasa (< 50%)."
+   },
+   {
+    "frase": "Miomas classificados como FIGO 5 e 6 são causas frequentes de hipermenorreia grave e sangramento uterino anormal volumoso.",
+    "porque": "O sangramento aumentado decorre tipicamente de lesões submucosas (FIGO 0, 1 e 2); miomas subserosos causam predominantemente sintomas compressivos e dor."
+   },
+   {
+    "frase": "Qualquer mioma que faça protrusão na superfície serosa é automaticamente categorizado como FIGO 5.",
+    "porque": "O critério divisor entre 5 e 6 é a porcentagem intramural: se a invasão no miométrio for menor que 50%, a classificação correta é FIGO 6."
+   }
+  ],
+  "fonte": "Aula VAT2 · Leiomiomatose uterina / Williams Ginecologia, Cap. 9"
+ },
+ "UTERO-PROVA01": {
+  "titulo": "Leiomiomatose Uterina — Classificação FIGO do mioma intramural puro (FIGO 4)",
+  "topicos": [
+   {
+    "rotulo": "Conceito de FIGO 4",
+    "texto": "Trata-se do leiomioma **intramural puro**, alojado integralmente na espessura do **miométrio uterino**.",
+    "sub": []
+   },
+   {
+    "rotulo": "Critério de contiguidade",
+    "texto": "Não apresenta qualquer contato com a **mucosa endometrial** internamente nem ultrapassa ou distorce a **serosa peritoneal** externamente.",
+    "sub": []
+   },
+   {
+    "rotulo": "Diferenciação com subtipos adjacentes",
+    "texto": "O sistema FIGO gradua os nódulos intramurais conforme a proximidade com as interfaces mucosas e serosas.",
+    "sub": [
+     {
+      "rotulo": "FIGO 3 vs. 4",
+      "texto": "O mioma FIGO 3 é 100% intramural, mas faz **contato íntimo com o endométrio**; o FIGO 4 é cercado por miométrio em toda a circunferência.",
+      "sub": []
+     },
+     {
+      "rotulo": "FIGO 4 vs. 5",
+      "texto": "O mioma FIGO 5 projeta-se externamente distorcendo a serosa; o FIGO 4 preserva o contorno uterino externo intacto.",
+      "sub": []
+     }
+    ]
+   },
+   {
+    "rotulo": "Abordagem terapêutica",
+    "texto": "Por não ter projeção intracavitária, o nódulo FIGO 4 **não é passível de ressecção histeroscópica**, demandando via laparoscópica ou laparotômica caso haja indicação cirúrgica.",
+    "sub": []
+   }
+  ],
+  "distratores": [
+   {
+    "frase": "O mioma FIGO 4 toca a cavidade endometrial, sendo tratado preferencialmente por ablação histeroscópica.",
+    "porque": "O nódulo FIGO 4 não toca o endométrio (o que toca é o FIGO 3) e localiza-se profundamente no miométrio, inacessível à histeroscopia cirúrgica padrão."
+   },
+   {
+    "frase": "Os miomas intramurais são agrupados indistintamente na classificação FIGO sob os números 2 e 3.",
+    "porque": "FIGO 2 é submucoso com invasão miometrial ≥ 50% e FIGO 3 é intramural encostando no endométrio; intramural verdadeiro isolado é FIGO 4."
+   },
+   {
+    "frase": "O leiomioma FIGO 4 é definido como uma lesão que deforma tanto a cavidade endometrial quanto a serosa pélvica.",
+    "porque": "Lesões híbridas transmurais que tocam ambas as superfícies recebem classificações combinadas (como FIGO 2-5); o FIGO 4 é estritamente confinado ao miométrio."
+   }
+  ],
+  "fonte": "Aula VAT2 · Leiomiomatose uterina / Berek & Novak · Tratado de Ginecologia, Cap. 15"
+ },
+ "PCONTRA-PROVA01": {
+  "titulo": "Contracepção Hormonal — Drospirenona, perfil de segurança e risco trombótico",
+  "topicos": [
+   {
+    "rotulo": "Farmacodinâmica da drospirenona",
+    "texto": "É um progestagênio análogo da **espironolactona** dotado de efeitos **antimineralocorticoide** e antiandrogênico, promovendo menor retenção de sódio e controle de acne.",
+    "sub": []
+   },
+   {
+    "rotulo": "Evidência sobre risco de TEV",
+    "texto": "Grandes estudos observacionais pós-comercialização (como EURAS e INAS) confirmam que pílulas combinadas com drospirenona apresentam **risco tromboembólico venoso comparável** ao dos contraceptivos com levonorgestrel.",
+    "sub": []
+   },
+   {
+    "rotulo": "Contraindicações absolutas cardiovasculares",
+    "texto": "Segundo os critérios de elegibilidade da OMS (**Categoria 4**), métodos combinados são terminantemente proibidos em situações de alto risco vascular.",
+    "sub": [
+     {
+      "rotulo": "Condições vasculares e cardíacas",
+      "texto": "**Doença arterial coronariana**, histórico de AVC, hipertensão grave (PAS ≥ 160 ou PAD ≥ 100 mmHg) e diabetes com vasculopatia.",
+      "sub": []
+     },
+     {
+      "rotulo": "Condições tromboembólicas e hepáticas",
+      "texto": "**Trombofilias conhecidas**, TVP/TEP prévio ou agudo, além de insuficiência hepática e cirrose descompensada.",
+      "sub": []
+     }
+    ]
+   }
+  ],
+  "distratores": [
+   {
+    "frase": "A drospirenona eleva expressivamente o risco de tromboembolismo venoso quando comparada a outros contraceptivos orais combinados de baixa dose.",
+    "porque": "Estudos prospectivos amplos de segurança demonstraram incidência de TEV semelhante entre usuárias de drospirenona e de outros progestagênios combinados."
+   },
+   {
+    "frase": "O efeito antimineralocorticoide da drospirenona induz hipercalemia clínica frequente, exigindo dosagens seriadas rotineiras de potássio sérico.",
+    "porque": "Em pacientes hígidas sem nefropatia e sem uso concomitante de inibidores da ECA ou poupadores de potássio, os níveis eletrolíticos mantêm-se estáveis sem necessidade de controle laboratorial."
+   },
+   {
+    "frase": "Mulheres tabagistas com 36 anos podem utilizar contraceptivo oral combinado com drospirenona devido ao seu baixo perfil androgênico.",
+    "porque": "Tabagismo com idade ≥ 35 anos (especialmente ≥ 15 cigarros/dia) é contraindicação absoluta (Categoria 4 da OMS) para qualquer contraceptivo hormonal combinado."
+   }
+  ],
+  "fonte": "Aula VAT2 · Contracepção / Aula de Farmaco · Farmacoterapia da contracepção / Berek & Novak, Cap. 9"
+ },
+ "CLIMAT-PROVA05": {
+  "titulo": "Climatério e Menopausa — Contraindicações da Terapia Hormonal (TH)",
+  "topicos": [
+   {
+    "rotulo": "Visão de prova vs. Diretrizes",
+    "texto": "Em provas teóricas com gabarito estrito, o **histórico pessoal de câncer de mama** costuma ser exigido como a contraindicação de maior destaque e proibição absoluta.",
+    "sub": []
+   },
+   {
+    "rotulo": "Contraindicações oncológicas formais",
+    "texto": "Neoplasias hormônio-dependentes ativas ou prévias, abrangendo **câncer de mama** em qualquer período da vida e **câncer de endométrio**, constituem impedimento categórico ao uso de estrogênios.",
+    "sub": []
+   },
+   {
+    "rotulo": "Contraindicações vasculares e sistêmicas",
+    "texto": "Eventos tromboembólicos agudos ou prévios (**TVP e TEP**), infarto agudo do miocárdio, AVC, **doença hepática ativa grave** e sangramento genital de causa não esclarecida contraindicam a TH.",
+    "sub": []
+   },
+   {
+    "rotulo": "Condições não contraindicadas",
+    "texto": "Osteoporose e histórico familiar isolado de câncer de mama **não configuram contraindicação absoluta**; a osteoporose com sintomas climatéricos constitui indicação clínica de tratamento.",
+    "sub": []
+   }
+  ],
+  "distratores": [
+   {
+    "frase": "A presença de histórico familiar de câncer de mama em parente de primeiro grau impede o início de qualquer modalidade de terapia hormonal.",
+    "porque": "Apenas o histórico pessoal da própria paciente é contraindicação absoluta; histórico familiar demanda avaliação individual de risco sem veto sistemático."
+   },
+   {
+    "frase": "Mulheres com osteopenia ou osteoporose estabelecida não devem receber reposição estrogênica pelo risco de piora do remodelamento ósseo.",
+    "porque": "A perda de massa óssea na menopausa é prevenida de forma eficaz pelos estrogênios, sendo a osteoporose uma das indicações clássicas aprovadas para a TH."
+   },
+   {
+    "frase": "Hipertensão arterial sistêmica compensada e diabetes controlado inviabilizam formalmente a prescrição de terapia hormonal.",
+    "porque": "Comorbidades crônicas controladas não são contraindicações absolutas; indica-se nesses contextos a via transdérmica de estrogênio para evitar a primeira passagem hepática."
+   }
+  ],
+  "fonte": "Aula VAT2 · Climatério e menopausa / Berek & Novak · Tratado de Ginecologia, Cap. 26"
+ },
+ "UTERO-PROVA08": {
+  "titulo": "Adenomiose — Diagnóstico por imagem e acurácia tecidual",
+  "topicos": [
+   {
+    "rotulo": "Método de maior acurácia global",
+    "texto": "A **ressonância magnética (RNM) de pelve** é o método de imagem com maior **acurácia diagnóstica e reprodutibilidade**, especialmente em úteros com volume aumentado ou distorcidos por nódulos.",
+    "sub": []
+   },
+   {
+    "rotulo": "Critérios diagnósticos na RNM",
+    "texto": "Avalia as camadas uterinas com alta resolução em ponderação T2.",
+    "sub": [
+     {
+      "rotulo": "Zona juncional mioendometrial",
+      "texto": "Espessamento da zona juncional **≥ 12 mm** é patognomônico; valores **< 8 mm** afastam o diagnóstico de adenomiose.",
+      "sub": []
+     },
+     {
+      "rotulo": "Focos ectópicos",
+      "texto": "Visualização de **microsspots hiperintensos** em T2 ou T1 dentro do miométrio, correspondendo a glândulas e estroma ectópicos com micro-hemorragias.",
+      "sub": []
+     }
+    ]
+   },
+   {
+    "rotulo": "Papel da ultrassonografia transvaginal (USTV)",
+    "texto": "É o exame de **primeira linha e rastreio**, porém apresenta perda de especificidade quando há coexistência de leiomiomas intramurais múltiplos.",
+    "sub": []
+   }
+  ],
+  "distratores": [
+   {
+    "frase": "A ultrassonografia transvaginal supera a ressonância magnética na diferenciação entre adenomiose focal e leiomiomas uterinos.",
+    "porque": "A ressonância magnética é superior à USTV na discriminação de miomas vs. adenomiomas devido ao contraste tecidual e delimitação da pseudocápsula."
+   },
+   {
+    "frase": "A tomografia computadorizada de pelve com contraste é o método de escolha para estadiar e confirmar adenomiose difusa.",
+    "porque": "A tomografia possui baixa resolução para partes moles ginecológicas e é incapaz de delimitar a zona juncional, não possuindo indicação para adenomiose."
+   },
+   {
+    "frase": "A medida de espessura da zona juncional mioendometrial de 6 mm na RNM firma o diagnóstico definitivo de adenomiose.",
+    "porque": "Uma zona juncional de 6 mm é estritamente fisiológica; o critério clássico de confirmação exige espessura ≥ 12 mm."
+   }
+  ],
+  "fonte": "Aula VAT2 · Adenomiose / Williams Ginecologia, Cap. 10"
+ },
+ "CLIMAT-PROVA02": {
+  "titulo": "Climatério e Menopausa — Dinâmica neuroendócrina e variações hormonais",
+  "topicos": [
+   {
+    "rotulo": "Fisiopatologia do declínio ovariano",
+    "texto": "A redução progressiva dos folículos primordiais acarreta queda precoce da **inibina B**, seguida pelo colapso na síntese gonadal de **estradiol (E2)**.",
+    "sub": []
+   },
+   {
+    "rotulo": "Resposta hipofisária (elevação do FSH)",
+    "texto": "A perda do feedback negativo exercido pelo estradiol e pela inibina desencadeia uma **elevação acentuada e persistente do FSH**, com aumento tardio e menos pronunciado do LH.",
+    "sub": []
+   },
+   {
+    "rotulo": "Comportamento das curvas gráficas",
+    "texto": "Nos gráficos do climatério, observa-se o cruzamento divergente: enquanto as curvas de **estrogênio sofrem queda sustentada**, a curva de **FSH ascende de forma proeminente**.",
+    "sub": []
+   },
+   {
+    "rotulo": "Diagnóstico na prática",
+    "texto": "Apesar do perfil laboratorial característico, o diagnóstico em mulheres > 45 anos com quadro clínico típico é **estritamente clínico** (12 meses de amenorreia).",
+    "sub": []
+   }
+  ],
+  "distratores": [
+   {
+    "frase": "Após a menopausa, os níveis de FSH caem progressivamente devido à exaustão e atrofia funcional da hipófise anterior.",
+    "porque": "A hipófise mantém plena capacidade secretora; os níveis de FSH sobem expressivamente por ausência do feedback inibitório estrogênico ovariano."
+   },
+   {
+    "frase": "O hormônio luteinizante (LH) é o primeiro e mais sensível marcador laboratorial a se elevar na transição menopausal.",
+    "porque": "O FSH eleva-se muito antes do LH, impulsionado pela perda precoce da inibina B secretada pelos folículos em maturação inicial."
+   },
+   {
+    "frase": "A dosagem sérica de FSH é obrigatória em todas as pacientes para confirmar a menopausa antes de propor qualquer intervenção.",
+    "porque": "Em mulheres acima de 45 anos com quadro climatérico típico e amenorreia há 1 ano, o diagnóstico é clínico, dispensando confirmação laboratorial rotineira."
+   }
+  ],
+  "fonte": "Aula VAT2 · Climatério e menopausa / Berek & Novak · Tratado de Ginecologia, Cap. 26"
+ },
+ "PCONTRA-PROVA04": {
+  "titulo": "Contracepção — Eficácia contraceptiva e Índice de Pearl",
+  "topicos": [
+   {
+    "rotulo": "Índice de Pearl",
+    "texto": "Expressa a taxa de falha calculando o **número de gestações por 100 mulheres ao longo de um ano de uso** (12 meses). Quanto menor for o valor numérico obtido, maior é a **eficácia contraceptiva** do método.",
+    "sub": []
+   },
+   {
+    "rotulo": "Implante subdérmico de etonogestrel",
+    "texto": "Apresenta o menor **Índice de Pearl (0,05 falhas/100 mulheres-ano)** dentre todos os métodos anticoncepcionais conhecidos. Sua taxa mantém-se inalterada tanto em **uso perfeito quanto em uso habitual** por não depender de adesão diária da usuária.",
+    "sub": []
+   },
+   {
+    "rotulo": "Hierarquia de eficácia dos LARCs",
+    "texto": "Os métodos reversíveis de longa duração superam amplamente os métodos dependentes da usuária e suplantam os procedimentos cirúrgicos definitivos.",
+    "sub": [
+     {
+      "rotulo": "Implante vs. Laqueadura",
+      "texto": "O **implante de etonogestrel (0,05)** possui eficácia clínica superior à **esterilização cirúrgica tubária (0,5)**.",
+      "sub": []
+     },
+     {
+      "rotulo": "Implante vs. DIUs",
+      "texto": "Supera as formulações intrauterinas, incluindo o **SIU de levonorgestrel (0,1 a 0,2)** e o **DIU de cobre T380A (0,6 a 0,8)**.",
+      "sub": []
+     }
+    ]
+   },
+   {
+    "rotulo": "Variabilidade de adesão",
+    "texto": "Métodos orais, adesivos e preservativos exibem alta discrepância de eficácia entre o **uso ideal (teórico)** e o **uso real (típico)**, ao passo que os **LARCs** eliminam o erro humano de administração.",
+    "sub": []
+   }
+  ],
+  "distratores": [
+   {
+    "frase": "A laqueadura tubária bilateral é o método contraceptivo com o menor Índice de Pearl registrado na literatura médica.",
+    "porque": "A laqueadura apresenta taxa de falha de aproximadamente 0,5 gestações por 100 mulheres-ano, sendo superada pelo implante de etonogestrel (0,05)."
+   },
+   {
+    "frase": "O dispositivo intrauterino de cobre e o SIU de levonorgestrel possuem taxas de falha inferiores às do implante subdérmico de etonogestrel.",
+    "porque": "Apesar da excelente eficácia dos dispositivos intrauterinos (0,2 a 0,8 falhas por 100 mulheres-ano), o implante subdérmico permanece como o método de menor falha global."
+   },
+   {
+    "frase": "O Índice de Pearl avalia a aceitabilidade do método mensurando a taxa de continuidade e satisfação ao final de cinco anos.",
+    "porque": "O Índice de Pearl quantifica unicamente o número de gestações não planejadas a cada 100 mulheres-ano, e não a taxa de descontinuação ou satisfação."
+   }
+  ],
+  "fonte": "Slide da aula Aula VAT2 · Contracepção e Livro Williams Ginecologia, Cap. 5"
+ },
+ "INFERT-PROVA02": {
+  "titulo": "Infertilidade Conjugal — Endocrinopatias e fatores metabólicos no abortamento",
+  "topicos": [
+   {
+    "rotulo": "Risco de abortamento na SOP metabólica",
+    "texto": "A **síndrome ovariana metabólica poliendócrina (SOP)** impõe uma taxa intrínseca de **abortamento precoce de 30% a 50%**, comparada a 15% na população sem a endocrinopatia. Constitui a principal condição clínica metabólica associada a perdas embrionárias repetidas de primeiro trimestre.",
+    "sub": []
+   },
+   {
+    "rotulo": "Mecanismos fisiopatológicos da perda",
+    "texto": "O ambiente neuroendócrino e metabólico da SOP compromete a maturação oocitária e a decidualização uterina por múltiplos eixos.",
+    "sub": [
+     {
+      "rotulo": "Resistência insulínica e hiperinsulinemia",
+      "texto": "Reduzem a expressão endometrial de **glicodelina** e **IGFBP-1**, substâncias essenciais à implantação e à imunomodulação trofoblástica.",
+      "sub": []
+     },
+     {
+      "rotulo": "Hipersecreção de LH e hiperandrogenismo",
+      "texto": "Provocam **envelhecimento oocitário prematuro**, maturação endometrial dessincronizada e atresia intrafolicular.",
+      "sub": []
+     }
+    ]
+   },
+   {
+    "rotulo": "Comparação com outras comorbidades",
+    "texto": "A **hipertensão crônica** e a **obesidade isolada** elevam complicações no segundo e terceiro trimestres (como pré-eclâmpsia e RCF), mas não atingem as taxas de perda embrionária precoce observadas na disfunção metabólica e ovulatória da SOP.",
+    "sub": []
+   }
+  ],
+  "distratores": [
+   {
+    "frase": "A hipertensão arterial sistêmica crônica é a condição clínica de maior risco intrínseco para abortamento espontâneo de primeiro trimestre.",
+    "porque": "A hipertensão crônica correlaciona-se com restrição de crescimento fetal, descolamento prematuro de placenta e pré-eclâmpsia tardia, tendo baixo impacto no abortamento precoce isolado."
+   },
+   {
+    "frase": "O aumento nas taxas de abortamento na SOP decorre exclusivamente do excesso de tecido adiposo periférico em pacientes obesas.",
+    "porque": "A resistência à insulina, o excesso de LH e o microambiente androgênico elevam o risco de perda mesmo em pacientes com SOP de peso corporal normal."
+   },
+   {
+    "frase": "O hipotireoidismo subclínico tratado apresenta índices de perda gestacional precoce superiores aos da síndrome ovariana metabólica.",
+    "porque": "Disfunções tireoidianas compensadas mantêm desfechos gestacionais favoráveis, não alcançando os 30% a 50% de perda descritos na SOP metabólica descompensada."
+   }
+  ],
+  "fonte": "Livro Berek & Novak, Cap. 19 e Livro Williams Ginecologia, Cap. 6 e 17"
+ },
+ "CICLO-PROVA03": {
+  "titulo": "Fisiologia do Ciclo Menstrual — Fase ovulatória e pico gonadotrófico",
+  "topicos": [
+   {
+    "rotulo": "Disparo do pico de LH",
+    "texto": "Resulta do **feedback positivo do estradiol**, desencadeado quando seus níveis séricos atingem patamar crítico (**> 200 pg/mL sustentados por 36 a 48 horas**) ao término da fase proliferativa.",
+    "sub": []
+   },
+   {
+    "rotulo": "Cascata de rotura folicular",
+    "texto": "O LH estimula a diferenciação das células foliculares, ativando mecanismos autócrinos e parácrinos inflamatórios imprescindíveis para o rompimento do estigma.",
+    "sub": [
+     {
+      "rotulo": "Síntese de prostaglandinas",
+      "texto": "A **PGF2α e PGE2** elevam-se no fluido folicular, ativando a musculatura lisa do ovário e liberando enzimas de digestão.",
+      "sub": []
+     },
+     {
+      "rotulo": "Enzimas proteolíticas e colagenases",
+      "texto": "O LH induz o **ativador do plasminogênio tecidual** e **colagenases**, promovendo digestão progressiva da parede do folículo para a extrusão oocitária.",
+      "sub": []
+     }
+    ]
+   },
+   {
+    "rotulo": "Retomada da meiose",
+    "texto": "O pico agudo de LH induz a **reativação da meiose I** no oócito (anteriormente paralisado em prófase I) e sua expulsão em metáfase II.",
+    "sub": []
+   },
+   {
+    "rotulo": "Cronologia ovulatória",
+    "texto": "A ovulação ocorre em média **34 a 36 horas após o início do surto de LH** e cerca de **10 a 12 horas após seu ápice máximo**.",
+    "sub": []
+   }
+  ],
+  "distratores": [
+   {
+    "frase": "A ovulação ocorre devido ao aumento agudo e explosivo da pressão hidrostática intrafolicular provocada pela elevação do FSH.",
+    "porque": "Estudos micrométricos demonstram que a pressão intrafolicular não aumenta antes da ovulação; o processo ocorre por proteólise e digestão da parede folicular mediadas pelo LH."
+   },
+   {
+    "frase": "O hormônio folículo-estimulante (FSH) é o agente primário que dispara a degradação proteolítica folicular e a formação do corpo lúteo.",
+    "porque": "O FSH promove o recrutamento e o crescimento inicial da camada granulosa, mas o LH é o disparador exclusivo da cascata inflamatória ovulatória e da luteinização."
+   },
+   {
+    "frase": "Os anti-inflamatórios não esteroides (AINEs) não interferem na ovulação, pois as prostaglandinas não têm papel na rotura do estigma ovariano.",
+    "porque": "As prostaglandinas são mediadores obrigatórios da extrusão folicular disparada pelo LH; o uso de AINEs no período periovulatório pode gerar a síndrome do folículo luteinizado não rompido (LUFS)."
+   }
+  ],
+  "fonte": "Slide da aula Aula VAT2 · Fisiologia do ciclo menstrual e Livro Williams Ginecologia, Cap. 15"
+ },
+ "INFERT-PROVA01": {
+  "titulo": "Infertilidade Conjugal — Fatores etiológicos e propedêutica básica",
+  "topicos": [
+   {
+    "rotulo": "Fator tuboperitoneal e Chlamydia",
+    "texto": "A infecção endocervical por **Chlamydia trachomatis** é o principal fator etiológico da **doença inflamatória pélvica (DIP)** subclínica, originando salpingite, aderências pélvicas e **obstrução tubária mecânica** bilateral.",
+    "sub": []
+   },
+   {
+    "rotulo": "Abordagem obrigatória do casal",
+    "texto": "A propedêutica de infertilidade deve ser invariavelmente **simultânea e conjugal** desde o início da investigação.",
+    "sub": [
+     {
+      "rotulo": "Espermograma sistemático",
+      "texto": "O **espermograma completo** é mandatório na primeira linha diagnóstica, inclusive em homens com paternidade comprovada anterior.",
+      "sub": []
+     },
+     {
+      "rotulo": "Distribuição causal",
+      "texto": "Fatores masculinos puros ou associados respondem por **40% a 50% dos casos de infertilidade**, justificando a avaliação seminal precoce.",
+      "sub": []
+     }
+    ]
+   },
+   {
+    "rotulo": "Classificação da anovulação",
+    "texto": "A **síndrome dos ovários policísticos (SOP)** representa a etiologia primária do **fator ovariano/ovulatório** (decorrente de anovulação crônica hiperandrogênica), sem acometimento intrínseco da permeabilidade tubária.",
+    "sub": []
+   }
+  ],
+  "distratores": [
+   {
+    "frase": "O fator masculino pode ser excluído da propedêutica inicial se o parceiro já gerou filhos em uniões prévias.",
+    "porque": "A fertilidade masculina é dinâmica e sujeita a declínio adquirido (varicocele, infecções, exposição a toxinas); o espermograma é sempre obrigatório na propedêutica básica."
+   },
+   {
+    "frase": "A bactéria Chlamydia trachomatis coloniza apenas a mucosa vaginal e cervical externa, sem relação com sinéquias e danos tubários.",
+    "porque": "A clamídia ascende pelo trato genital superior e gera destruição ciliar, fibrose intratubária, hidrossalpinge e aderências peritubárias."
+   },
+   {
+    "frase": "A síndrome dos ovários policísticos é considerada um defeito clássico de fator tuboperitoneal na investigação conjugal.",
+    "porque": "A SOP enquadra-se estritamente como causa de fator ovulatório (disfunção anovulatória hormonal), mantendo tubas e peritônio anatômica e funcionalmente pérvios."
+   }
+  ],
+  "fonte": "Slide da aula Aula VAT2 · Infertilidade conjugal e Livro Berek & Novak, Cap. 32"
+ },
+ "CLIMAT-PROVA01": {
+  "titulo": "Climatério e Pós-Menopausa — Fisiologia hormonal e diagnóstico",
+  "topicos": [
+   {
+    "rotulo": "Falência do feedback ovariano",
+    "texto": "A exaustão numérica do pool folicular encerra a produção endógena ovariana de **estradiol e inibina B**, abolindo o **feedback negativo** sobre o eixo hipotálamo-hipofisário.",
+    "sub": []
+   },
+   {
+    "rotulo": "Elevação marcante do FSH",
+    "texto": "A ausência de inibição central gera um aumento acentuado e sustentado dos níveis séricos de **FSH (geralmente > 30 a 40 mUI/mL)**, caracterizando um estado de **hipogonadismo hipergonadotrófico**.",
+    "sub": []
+   },
+   {
+    "rotulo": "Cinética hormonal e esteroide predominante",
+    "texto": "A transição menopáusica segue uma sequência endócrina bem determinada até o predomínio estrogênico periférico.",
+    "sub": [
+     {
+      "rotulo": "Declínio de Inibina B vs. FSH",
+      "texto": "A queda precoce da **inibina B** folicular precede o declínio do estradiol e atua como o **gatilho inicial da ascensão do FSH**.",
+      "sub": []
+     },
+     {
+      "rotulo": "Predomínio de estrona (E1)",
+      "texto": "Na pós-menopausa, o **estradiol (E2)** cai vertiginosamente e a **estrona (E1)**, derivada da aromatização periférica da androstenediona no tecido adiposo, torna-se o estrogênio circulante predominante.",
+      "sub": []
+     }
+    ]
+   },
+   {
+    "rotulo": "Diagnóstico eminentemente clínico",
+    "texto": "A menopausa é um marco temporal retrospectivo definido após **12 meses consecutivos de amenorreia** em mulher na faixa etária habitual, dispensando dosagens laboratoriais de rotina.",
+    "sub": []
+   }
+  ],
+  "distratores": [
+   {
+    "frase": "Os níveis de FSH encontram-se suprimidos na pós-menopausa devido à involução fisiológica dos gonadotrofos hipofisários.",
+    "porque": "A hipófise mantém capacidade secretora normal e eleva consideravelmente o FSH em resposta à ausência de inibina B e estradiol ovarianos."
+   },
+   {
+    "frase": "A confirmação da menopausa em mulheres climatéricas exige obrigatoriamente dosagens hormonais séricas seriadas de FSH e LH.",
+    "porque": "O diagnóstico da menopausa em mulheres acima de 45 anos com quadro clínico típico é estritamente clínico após 12 meses de amenorreia inexplicada."
+   },
+   {
+    "frase": "O estradiol ovariano permanece como o estrogênio mais abundante e biologicamente ativo no organismo feminino na pós-menopausa.",
+    "porque": "Com a atresia dos folículos, a síntese de estradiol colapsa e a estrona, produzida perifericamente por aromatização no tecido adiposo, passa a predominar."
+   }
+  ],
+  "fonte": "Slide da aula Aula VAT2 · Climatério e menopausa e Livro Berek & Novak, Cap. 34"
+ },
+ "VULVO-PROVA07": {
+  "titulo": "Infecções Sexualmente Transmissíveis — Agentes etiológicos das úlceras genitais",
+  "topicos": [
+   {
+    "rotulo": "Herpes genital",
+    "texto": "Causado pelo **Herpes Simplex Vírus tipo 1 e tipo 2 (HSV-1 e HSV-2)**, manifestando-se como **vesículas múltiplas agrupadas** sob base eritematosa que rompem formando úlceras superficiais muito dolorosas.",
+    "sub": []
+   },
+   {
+    "rotulo": "Agentes das úlceras bacterianas clássicas",
+    "texto": "O diagnóstico diferencial das úlceras genitais requer a correlação precisa entre a morfologia da lesão e a bactéria causal.",
+    "sub": [
+     {
+      "rotulo": "Sífilis primária (cancro duro)",
+      "texto": "Etiologia por **Treponema pallidum**; caracteriza-se por **úlcera única, indolor, de base limpa e bordas endurecidas**.",
+      "sub": []
+     },
+     {
+      "rotulo": "Cancro mole (cancroide)",
+      "texto": "Etiologia por **Haemophilus ducreyi**; cursa com **úlceras múltiplas, dolorosas, de fundo necrótico purulento e bordas irregulares**.",
+      "sub": []
+     },
+     {
+      "rotulo": "Donovanose",
+      "texto": "Etiologia por **Klebsiella granulomatis**; apresenta lesão **úlcero-vegetante crônica, indolor, vermelho-viva e friável**, com corpúsculos de Donovan.",
+      "sub": []
+     },
+     {
+      "rotulo": "Linfogranuloma venéreo",
+      "texto": "Etiologia por **Chlamydia trachomatis (sorotipos L1, L2 e L3)**; manifesta-se por pápula/úlcera fugaz seguida de **adenopatia inguinal dolorosa com múltiplos trajetos fistulosos**.",
+      "sub": []
+     }
+    ]
+   }
+  ],
+  "distratores": [
+   {
+    "frase": "O cancro mole é provocado pelo espiroqueta Treponema pallidum e origina adenopatia inguinal bilateral endurecida e indolor.",
+    "porque": "O Treponema pallidum causa a sífilis primária (cancro duro); o cancro mole é causado pelo Haemophilus ducreyi e produz úlceras amolecidas e muito dolorosas com bubão inflamatório."
+   },
+   {
+    "frase": "A donovanose é uma infecção viral ulcerativa aguda autolimitada transmitida pelo papilomavírus humano (HPV).",
+    "porque": "A donovanose é uma infecção bacteriana granulomatosa crônica progressiva causada pela Klebsiella granulomatis, enquanto o HPV induz lesões condilomatosas verrucosas."
+   },
+   {
+    "frase": "O linfogranuloma venéreo decorre da infecção crônica pelos sorotipos D a K de Chlamydia trachomatis.",
+    "porque": "Os sorotipos D a K de Chlamydia trachomatis provocam uretrite, cervicite e DIP; a afecção invasiva do linfogranuloma venéreo restringe-se aos sorotipos L1, L2 e L3."
+   }
+  ],
+  "fonte": "Slide da aula Aula VAT2 · Infecções genitais e ISTs e Livro Berek & Novak, Cap. 18"
+ },
+ "PCONTRA-PROVA02": {
+  "titulo": "Contracepção Hormonal — Métodos com formulação exclusiva de progestagênios",
+  "topicos": [
+   {
+    "rotulo": "Conceito e indicações",
+    "texto": "Métodos **livres de estrogênio** utilizam progestinas isoladas, sendo a principal alternativa para lactantes no puerpério imediato e mulheres com contraindicação vascular ou trombótica aos combinados.",
+    "sub": []
+   },
+   {
+    "rotulo": "Apresentações com progestina isolada",
+    "texto": "Disponibilizam-se em formulações de ação intrauterina, subdérmica, oral e intramuscular.",
+    "sub": [
+     {
+      "rotulo": "SIU de Levonorgestrel",
+      "texto": "Dispositivo intrauterino que libera **levonorgestrel** localmente, provocando **espessamento do muco cervical e atrofia do endométrio**.",
+      "sub": []
+     },
+     {
+      "rotulo": "Implante subdérmico",
+      "texto": "Bastão único contendo **etonogestrel**, atuando por **bloqueio ovulatório de alta potência** sem associar estrogênio.",
+      "sub": []
+     },
+     {
+      "rotulo": "Minipílula / Pílulas orais isoladas",
+      "texto": "Comprimidos orais diários formulados exclusivamente com **desogestrel, drospirenona ou noretisterona**.",
+      "sub": []
+     },
+     {
+      "rotulo": "Injetável trimestral",
+      "texto": "Depósito intramuscular de **acetato de medroxiprogesterona (DMPA 150 mg)** a cada três meses.",
+      "sub": []
+     }
+    ]
+   },
+   {
+    "rotulo": "Métodos combinados (com estrogênio)",
+    "texto": "O **adesivo transdérmico** (etinilestradiol + norelgestromina) e o **anel vaginal** (etinilestradiol + etonogestrel) são **métodos hormonais combinados**, contendo obrigatoriamente fração estrogênica.",
+    "sub": []
+   }
+  ],
+  "distratores": [
+   {
+    "frase": "O anel vaginal flexível e o adesivo transdérmico representam métodos anticoncepcionais compostos apenas por progestogênios isolados.",
+    "porque": "O anel vaginal e o adesivo transdérmico são métodos combinados que contêm etinilestradiol (estrogênio sintético) associado a uma progestina."
+   },
+   {
+    "frase": "O anel vaginal pode ser prescrito com segurança para mulheres com enxaqueca com aura por não conter estrogênios na sua composição.",
+    "porque": "O anel vaginal contém etinilestradiol e pertence à Categoria 4 da OMS (contraindicação absoluta) em pacientes portadoras de enxaqueca com aura pelo risco de AVE."
+   },
+   {
+    "frase": "O SIU liberador de levonorgestrel contém doses mínimas de etinilestradiol para controle de sangramento uterino.",
+    "porque": "Os sistemas intrauterinos hormonais liberam exclusivamente levonorgestrel, sem nenhuma associação de componentes estrogênicos."
+   }
+  ],
+  "fonte": "Slide da aula Aula VAT2 · Contracepção e Livro Williams Ginecologia, Cap. 5"
+ },
+ "UTERO-PROVA03": {
+  "titulo": "Leiomiomatose Uterina — Propedêutica cirúrgica e diagnóstico por videolaparoscopia",
+  "topicos": [
+   {
+    "rotulo": "Campo de visualização da laparoscopia",
+    "texto": "Permite a inspeção direta da **cavidade peritoneal e da superfície serosa externa** do corpo uterino, tubas uterinas, ovários e peritônio pélvico.",
+    "sub": []
+   },
+   {
+    "rotulo": "Indicação diagnóstica e terapêutica nos miomas",
+    "texto": "Método de eleição para abordar e enuclejar **leiomiomas subserosos e intramurais** que promovem abaulamento e distorção do relevo seroso uterino.",
+    "sub": []
+   },
+   {
+    "rotulo": "Avaliação de patologias concomitantes",
+    "texto": "Possibilita a identificação simultânea de **aderências pélvicas, hidrossalpinges e focos de endometriose peritoneal**, frequentes causas associadas de dor e infertilidade.",
+    "sub": []
+   },
+   {
+    "rotulo": "Limitação técnica intrínseca",
+    "texto": "A videolaparoscopia **não acessa o interior da cavidade endometrial**, sendo incapaz de diagnosticar diretamente patologias intracavitárias focais como pólipos e miomas submucosos puros.",
+    "sub": []
+   }
+  ],
+  "distratores": [
+   {
+    "frase": "A videolaparoscopia é o exame endoscópico indicado para visualizar e ressecar leiomiomas submucosos pedunculados intracavitários.",
+    "porque": "Lesões situadas no interior da cavidade endometrial são inspecionadas e operadas via histeroscopia transcervical, e não por laparoscopia abdominal."
+   },
+   {
+    "frase": "A videolaparoscopia identifica com facilidade nódulos intramurais profundos que não alteram o contorno externo da serosa.",
+    "porque": "A óptica laparoscópica restringe-se ao plano peritoneal seroso; miomas intramurais sem abaulamento da superfície exigem avaliação por ultrassonografia ou ressonância magnética."
+   },
+   {
+    "frase": "A videolaparoscopia é um exame não cirúrgico realizado no consultório ambulatorial sem necessidade de anestesia ou pneumoperitônio.",
+    "porque": "A laparoscopia é um procedimento cirúrgico invasivo sob anestesia geral, que requer pneumoperitônio e punção da parede abdominal com trocartes."
+   }
+  ],
+  "fonte": "Slide da aula Aula VAT2 · Leiomiomatose uterina e Livro Berek & Novak, Cap. 15 e 22"
+ },
+ "UTERO-PROVA04": {
+  "titulo": "Leiomiomatose Uterina — Propedêutica endoscópica e diagnóstico dos miomas submucosos",
+  "topicos": [
+   {
+    "rotulo": "Definição da videohisteroscopia",
+    "texto": "Consiste na **inspeção endoscópica direta da cavidade uterina e do canal endocervical** por via transcervical com distensão líquida, configurando o padrão-ouro para a avaliação do compartimento endometrial.",
+    "sub": []
+   },
+   {
+    "rotulo": "Diagnóstico e classificação dos miomas submucosos",
+    "texto": "Permite visualizar a relação do nódulo com a cavidade e planejar a conduta cirúrgica.",
+    "sub": [
+     {
+      "rotulo": "Classificação da FIGO/ESGE",
+      "texto": "Estratifica os miomas submucosos em **Tipo 0** (100% intracavitário, pedunculado), **Tipo 1** (> 50% intracavitário, séssil) e **Tipo 2** (< 50% intracavitário, com maior penetração miometrial).",
+      "sub": []
+     },
+     {
+      "rotulo": "Segurança cirúrgica pré-miomectomia",
+      "texto": "Avalia o leito vascular e orienta a ressecção com alça de ressectoscópio, exigindo exame de imagem complementar (USIS ou RM) para verificar a **margem miometrial livre até a serosa**.",
+      "sub": []
+     }
+    ]
+   },
+   {
+    "rotulo": "Diferenciação intracavitária",
+    "texto": "Distingue prontamente miomas submucosos de **pólipos endometriais, hiperplasias atípicas, adenocarcinomas e sinéquias intrauterinas**, viabilizando biópsia dirigida sob visão direta.",
+    "sub": []
+   }
+  ],
+  "distratores": [
+   {
+    "frase": "A videohisteroscopia diagnóstica permite a inspeção direta da superfície peritoneal e a excisão de leiomiomas subserosos.",
+    "porque": "A histeroscopia atua estritamente no interior da cavidade endometrial; lesões da serosa peritoneal dependem de acesso por videolaparoscopia."
+   },
+   {
+    "frase": "Todos os leiomiomas intramurais profundos (FIGO 4) devem ser tratados rotineiramente por miomectomia histeroscópica ambulatorial.",
+    "porque": "Nódulos intramurais sem contato com a cavidade endometrial não são passíveis de ressecção histeroscópica e apresentam risco inaceitável de sangramento e perfuração uterina."
+   },
+   {
+    "frase": "A ultrassonografia transvaginal simples é superior à videohisteroscopia para confirmar e diferenciar pólipos endometriais de pequenos miomas submucosos.",
+    "porque": "A histeroscopia oferece visualização macroscópica direta em tempo real e permite biópsia orientada, superando a ultrassonografia convencional na avaliação intracavitária."
+   }
+  ],
+  "fonte": "Slide da aula Aula VAT2 · Leiomiomatose uterina e Livro Williams Ginecologia, Cap. 9 e 42"
+ },
+ "CICLO-PROVA01": {
+  "titulo": "Reserva Ovariana — Hormônio antimülleriano como marcador de falência gametocítica",
+  "topicos": [
+   {
+    "rotulo": "Origem celular",
+    "texto": "Secretado pelas **células da granulosa** de folículos pré-antrais e antrais precoces, refletindo diretamente o pool de folículos primordiais em repouso.",
+    "sub": []
+   },
+   {
+    "rotulo": "Estabilidade sérica",
+    "texto": "Apresenta concentrações circulantes **estáveis ao longo do ciclo menstrual**, dispensando coleta em dia específico da menstruação.",
+    "sub": []
+   },
+   {
+    "rotulo": "Precocidade temporal",
+    "texto": "Constitui o marcador sérico mais **precoce e sensível**, declinando anos antes da elevação do FSH ou do encurtamento dos ciclos menstruais.",
+    "sub": []
+   },
+   {
+    "rotulo": "Interpretação quantitativa",
+    "texto": "Mensura exclusivamente a **quantidade folicular** remanescente, não avaliando a qualidade biológica ou a integridade cromossômica dos oócitos.",
+    "sub": []
+   }
+  ],
+  "distratores": [
+   {
+    "frase": "O FSH sérico é o primeiro marcador laboratorial a se alterar na perda inicial de folículos.",
+    "porque": "O FSH eleva-se apenas após a queda da inibina B folicular, enquanto o AMH cai de forma contínua e muito mais precoce."
+   },
+   {
+    "frase": "A dosagem do AMH exige coleta restrita entre o 2º e o 4º dia da menstruação.",
+    "porque": "Diferente das gonadotrofinas e do estradiol, o AMH não flutua ciclicamente e pode ser colhido em qualquer fase do ciclo."
+   },
+   {
+    "frase": "Níveis normais de AMH atestam excelente qualidade oocitária e alta fertilidade espontânea.",
+    "porque": "O AMH é um marcador estritamente quantitativo de reserva folicular, sem correlação direta com a competência citoplasmática ou genética do óvulo."
+   }
+  ],
+  "fonte": "Williams Ginecologia, Cap. 19 (Infertilidade) e Cap. 21 (Transição Menopáusica); Aula VAT2 · Climatério e menopausa"
+ },
+ "VULVO-PROVA02": {
+  "titulo": "Vaginose Bacteriana — Gardnerella vaginalis e biofilme epitelial",
+  "topicos": [
+   {
+    "rotulo": "Agente protagonista",
+    "texto": "A **Gardnerella vaginalis** é o microrganismo central e mais prevalente na vaginose bacteriana, presente na imensa maioria dos casos sintomáticos.",
+    "sub": []
+   },
+   {
+    "rotulo": "Formação de biofilme",
+    "texto": "Adere fortemente ao epitélio escamoso vaginal e sintetiza **biofilme aderente e denso**, estruturando o microambiente para a colonização de anaeróbios estritos.",
+    "sub": []
+   },
+   {
+    "rotulo": "Geração de clue cells",
+    "texto": "A proliferação sobre as células epiteliais esfoliadas obscurece suas bordas celulares características, gerando as **células-guia (clue cells)** ao exame microscópico a fresco.",
+    "sub": []
+   },
+   {
+    "rotulo": "Marcador de Amsel e Nugent",
+    "texto": "Sua identificação citológica representa critério maior de **Amsel** e componente morfológico essencial de cocobacilos com Gram variável no escore de **Nugent**.",
+    "sub": []
+   }
+  ],
+  "distratores": [
+   {
+    "frase": "A Gardnerella vaginalis atua isoladamente como patógeno invasor clássico e purulento.",
+    "porque": "A condição é uma disbiose polimicrobiana sinérgica e superficial, tipicamente caracterizada pela ausência de leucócitos e de resposta inflamatória tecidual."
+   },
+   {
+    "frase": "A presença isolada de Gardnerella vaginalis na cultura vaginal confirma o diagnóstico de vaginose.",
+    "porque": "A bactéria coloniza a vagina de até 50% das mulheres assintomáticas; o diagnóstico exige critérios clínicos de Amsel ou escore bacterioscópico de Nugent."
+   },
+   {
+    "frase": "A transmissão da Gardnerella vaginalis classifica a vaginose como uma IST clássica que exige tratamento simultâneo do parceiro.",
+    "porque": "Trata-se de desequilíbrio endógeno da microbiota; estudos clínicos demonstraram que tratar o parceiro não reduz recorrências nem melhora o desfecho."
+   }
+  ],
+  "fonte": "Berek & Novak · Tratado de Ginecologia, Cap. 18 (Infecções Geniturinárias e DSTs); Aula VAT2 · Infecções genitais e ISTs"
+ },
+ "VULVO-PROVA01": {
+  "titulo": "Vaginose Bacteriana — Etiopatogenia polimicrobiana e micoplasmas genitais",
+  "topicos": [
+   {
+    "rotulo": "Disbiose sinérgica",
+    "texto": "Caracteriza-se pela acentuada **redução de Lactobacillus** produtores de H₂O₂ associada à proliferação de 100 a 1.000 vezes de uma flora mista anaeróbia.",
+    "sub": []
+   },
+   {
+    "rotulo": "Espectro microbiológico",
+    "texto": "Compreende espécies anaeróbias e facultativas que coexistem de forma associada no exsudato vaginal.",
+    "sub": [
+     {
+      "rotulo": "Micoplasmas genitais",
+      "texto": "O **Mycoplasma hominis** e o **Ureaplasma urealyticum** multiplicam-se ativamente na quebra da barreira ácida normal.",
+      "sub": []
+     },
+     {
+      "rotulo": "Anaeróbios estritos",
+      "texto": "Bastonetes curvos e móveis como **Mobiluncus spp.**, além de **Prevotella**, **Bacteroides** e **Atopobium vaginae**.",
+      "sub": []
+     }
+    ]
+   },
+   {
+    "rotulo": "Produção de aminas",
+    "texto": "O metabolismo bacteriano descarboxila aminoácidos em **putrescina e cadaverina**, que volatilizam odor fétido característico sob pH alcalino.",
+    "sub": []
+   }
+  ],
+  "distratores": [
+   {
+    "frase": "O Mycoplasma hominis atua como agente infeccioso unifatorial de cervicite purulenta na ausência de outras bactérias.",
+    "porque": "Na vaginose, o Mycoplasma hominis faz parte do pool polimicrobiano sinérgico de supercrescimento vaginal, diferindo do Mycoplasma genitalium que se liga a cervicite e DIP."
+   },
+   {
+    "frase": "A vaginose bacteriana decorre da invasão primária de patógenos exógenos encapsulados em epitélio inflamado.",
+    "porque": "É uma alteração funcional da comunidade ecológica comensal, decorrente da elevação do pH vaginal e perda do antagonismo dos lactobacilos."
+   },
+   {
+    "frase": "O encontro de bacilos Gram-positivos longos predomina nos casos graves com presença de Mobiluncus e Mycoplasma.",
+    "porque": "Bacilos Gram-positivos longos correspondem aos lactobacilos protetores, que se tornam escassos ou ausentes no escore de Nugent alterado."
+   }
+  ],
+  "fonte": "Williams Ginecologia, Cap. 3 (Infecção Ginecológica); Aula VAT2 · Infecções genitais e ISTs"
+ },
+ "VULVO-PROVA06": {
+  "titulo": "Úlceras Genitais — Sífilis primária e morfologia do cancro duro",
+  "topicos": [
+   {
+    "rotulo": "Morfologia clássica",
+    "texto": "Apresenta-se como **úlcera genital única, indolor**, com base endurecida e infiltrada à palpação, bordas nítidas e fundo limpo sem exsudato purulento.",
+    "sub": []
+   },
+   {
+    "rotulo": "História natural",
+    "texto": "Surge após incubação de 10 a 90 dias (média de 21 dias) e sofre **cicatrização espontânea** em 2 a 6 semanas, mesmo sem antibioticoterapia.",
+    "sub": []
+   },
+   {
+    "rotulo": "Linfonodomegalia satélite",
+    "texto": "Associa-se a **adenopatia inguinal indolor**, bilateral, móvel e não supurativa, acompanhando a inoculação do Treponema pallidum.",
+    "sub": []
+   },
+   {
+    "rotulo": "Abordagem diagnóstica e terapêutica",
+    "texto": "Investigada por microscopia de **campo escuro** na fase precoce ou testes sorológicos, sendo tratada de primeira linha com **penicilina benzatina**.",
+    "sub": []
+   }
+  ],
+  "distratores": [
+   {
+    "frase": "O cancro duro manifesta-se tipicamente como múltiplas erosões rasas, coalescentes e intensamente dolorosas.",
+    "porque": "Múltiplas lesões coalescentes e muito dolorosas são típicas de vesículas ulceradas do herpes genital ou do cancro mole."
+   },
+   {
+    "frase": "O desaparecimento espontâneo da úlcera após algumas semanas indica cura microbiológica espontânea da infecção.",
+    "porque": "A involução da lesão primária reflete apenas a evolução natural da infecção para a fase de latência e disseminação secundária sistêmica."
+   },
+   {
+    "frase": "A presença de fundo purulento com odor fétido e linfonodo fistulizado é achado patognomônico da sífilis primária.",
+    "porque": "Bordas amolecidas, fundo purulento e linfonodomegalia supurativa unilateral que fistuliza definem o cancro mole por Haemophilus ducreyi."
+   }
+  ],
+  "fonte": "Berek & Novak · Tratado de Ginecologia, Cap. 18 (Infecções Geniturinárias e DSTs); Aula VAT2 · Infecções genitais e ISTs"
+ },
+ "CICLO-PROVA02": {
+  "titulo": "Reserva Ovariana — Avaliação gonadotrófica com FSH basal",
+  "topicos": [
+   {
+    "rotulo": "Fisiologia do feedback",
+    "texto": "Com a diminuição do número de folículos, ocorre **queda na produção de inibina B**, desinibindo a adeno-hipófise e elevando o FSH basal.",
+    "sub": []
+   },
+   {
+    "rotulo": "Janela de coleta",
+    "texto": "A dosagem deve ser realizada entre o **3º e o 5º dia do ciclo**, momento em que o feedback estrogênico e progestacional encontra-se em nadir.",
+    "sub": []
+   },
+   {
+    "rotulo": "Pontos de corte clínicos",
+    "texto": "Valores basais **inferiores a 8–10 mUI/mL** indicam reserva adequada, enquanto níveis persistentes **acima de 10–15 mUI/mL** sinalizam declínio folicular acentuado.",
+    "sub": []
+   },
+   {
+    "rotulo": "Limitação de variabilidade",
+    "texto": "Apresenta considerável **variação interciclo**, motivo pelo qual valores normais não excluem perda sutil em mulheres de idade reprodutiva avançada.",
+    "sub": []
+   }
+  ],
+  "distratores": [
+   {
+    "frase": "A dosagem isolada do FSH pode ser colhida em qualquer fase do ciclo menstrual com a mesma acurácia prognóstica.",
+    "porque": "Na fase lútea ou periovulatória os níveis hormonais mascaram a secreção basal, exigindo padronização restrita na fase folicular precoce."
+   },
+   {
+    "frase": "O aumento do FSH basal decorre da falência hipotalâmica na liberação pulsátil de GnRH.",
+    "porque": "A disfunção é primariamente ovariana periférica por depleção da massa folicular produtora de inibina, mantendo o eixo central hiperestimulado."
+   },
+   {
+    "frase": "Um valor normal de FSH no início do ciclo em mulher de 42 anos garante fertilidade idêntica à de uma mulher jovem.",
+    "porque": "O FSH possui baixa sensibilidade para predizer gestação espontânea e não reflete as aneuploidias e o envelhecimento oocitário dependentes da idade cronológica."
+   }
+  ],
+  "fonte": "Williams Ginecologia, Cap. 19 (Infertilidade); Aula VAT2 · Infertilidade conjugal"
+ },
+ "VULVO-PROVA03": {
+  "titulo": "Candidíase Vulvovaginal — Fatores predisponentes e ruptura da imunidade local",
+  "topicos": [
+   {
+    "rotulo": "Microbiologia comensal",
+    "texto": "A **Candida albicans** habita a microbiota vaginal normal de até 20 a 50% das mulheres sem determinar agressão tecidual ou sintomas clínicos.",
+    "sub": []
+   },
+   {
+    "rotulo": "Fatores de desequilíbrio",
+    "texto": "A proliferação fúngica e a transição para pseudo-hifas invasivas exigem alterações específicas no hospedeiro.",
+    "sub": [
+     {
+      "rotulo": "Antibioticoterapia",
+      "texto": "O uso de antibióticos de amplo espectro **suprime lactobacilos protetores**, removendo o antagonismo bacteriano fisiológico.",
+      "sub": []
+     },
+     {
+      "rotulo": "Imunodepressão e diabetes",
+      "texto": "A **hiperglicemia** e a queda da imunidade celular facilitam a adesão fúngica e servem de substrato energético para a levedura.",
+      "sub": []
+     },
+     {
+      "rotulo": "Hiperestrogenismo",
+      "texto": "Estados com estrogênio elevado (gestação ou ACO) elevam os depósitos de **glicogênio no epitélio**, acidificando o meio de forma favorável ao fungo.",
+      "sub": []
+     }
+    ]
+   },
+   {
+    "rotulo": "Ambiente ácido",
+    "texto": "Diferente de outras infecções, prolifera intensamente mantendo o **pH vaginal ácido (< 4,5)** e teste de aminas estritamente negativo.",
+    "sub": []
+   }
+  ],
+  "distratores": [
+   {
+    "frase": "A elevação do pH vaginal acima de 5,0 por infecções bacterianas é o gatilho patogênico da candidíase.",
+    "porque": "O crescimento de Candida ocorre em meio ácido fisiológico com pH inferior a 4,5, sendo inibida pelo meio fortemente alcalinizado."
+   },
+   {
+    "frase": "A candidíase vulvovaginal é transmitida quase exclusivamente por via sexual, exigindo quimioprofilaxia sistemática de contatos.",
+    "porque": "A esmagadora maioria dos episódios decorre de reativação endógena a partir de quebra imunológica ou farmacológica da homeostase local."
+   },
+   {
+    "frase": "O uso de metronidazol oral prévio reduz a chance de colonização fúngica sintomática.",
+    "porque": "Pelo contrário, qualquer antibioticoterapia prévia altera a ecologia da flora vaginal e frequentemente precipita surtos de candidíase."
+   }
+  ],
+  "fonte": "Williams Ginecologia, Cap. 3 (Infecção Ginecológica); Aula VAT2 · Infecções genitais e ISTs"
+ },
+ "CICLO-PROVA04": {
+  "titulo": "Ciclo Endometrial — Ação da progesterona na diferenciação secretora",
+  "topicos": [
+   {
+    "rotulo": "Comando lúteo",
+    "texto": "A síntese maciça de **progesterona pelo corpo lúteo** após o pico ovulatório de LH converte o endométrio proliferativo em padrão secretor.",
+    "sub": []
+   },
+   {
+    "rotulo": "Diferenciação glandular",
+    "texto": "Cessa a proliferação celular estrogênica mitótica e induz o acúmulo de **vacúolos subnucleares ricos em glicogênio**, com posterior secreção intraluminal.",
+    "sub": []
+   },
+   {
+    "rotulo": "Modificações estromais e vasculares",
+    "texto": "Determina intenso **edema de estroma**, aumento da tortuosidade e espiralização das **arteríolas espiraladas**, preparando o leito para a decidualização.",
+    "sub": []
+   },
+   {
+    "rotulo": "Janela de implantação",
+    "texto": "Sua ação atinge o ápice funcional entre o **6º e o 8º dia pós-ovulação**, viabilizando a receptividade endometrial à nidação do blastocisto.",
+    "sub": []
+   }
+  ],
+  "distratores": [
+   {
+    "frase": "O estradiol é o hormônio primário condutor das transformações glandulares e do edema na segunda metade do ciclo.",
+    "porque": "O estradiol comanda a fase proliferativa mitótica inicial, enquanto a diferenciação funcional secretora depende obrigatoriamente da progesterona."
+   },
+   {
+    "frase": "O endométrio secretor é caracterizado histopatologicamente por elevadas taxas de mitose e espessamento contínuo das glândulas retas.",
+    "porque": "A progesterona bloqueia mitoses e a síntese de DNA induzida por estrogênios, convertendo glândulas retas em estruturas tortuosas e ativas."
+   },
+   {
+    "frase": "A secreção endometrial de glicogênio ocorre independentemente da ovulação na ausência de corpo lúteo funcionante.",
+    "porque": "Sem ovulação não há corpo lúteo nem síntese de progesterona, resultando em proliferação endometrial anovulatória desprovida de diferenciação secretora."
+   }
+  ],
+  "fonte": "Berek & Novak · Tratado de Ginecologia, Cap. 7 (Fisiologia Reprodutiva); Aula VAT2 · Fisiologia do ciclo menstrual"
+ },
+ "PCONTRA-PROVA03": {
+  "titulo": "Contracepção Hormonal — Métodos com formulações contendo apenas progestagênio",
+  "topicos": [
+   {
+    "rotulo": "Conceito de método livre de estrogênio",
+    "texto": "Desenvolvidos para conferir alta eficácia contraceptiva **eliminando os riscos tromboembólicos e cardiovasculares** associados aos estrogênios.",
+    "sub": []
+   },
+   {
+    "rotulo": "Apresentações com progestagênio isolado",
+    "texto": "Compreendem opções orais, parenterais e intrauterinas amplamente utilizadas na prática ginecológica.",
+    "sub": [
+     {
+      "rotulo": "Sistemas de longa duração (LARCs)",
+      "texto": "O **SIU com levonorgestrel** (ação tópica intrauterina) e o **implante subdérmico de etonogestrel** (liberação contínua por 3 anos).",
+      "sub": []
+     },
+     {
+      "rotulo": "Formas de uso regular",
+      "texto": "A **minipílula oral** (desogestrel, noretisterona, drospirenona) e o **injetável trimestral** de acetato de medroxiprogesterona de depósito (AMPD).",
+      "sub": []
+     }
+    ]
+   },
+   {
+    "rotulo": "Diferenciação dos combinados",
+    "texto": "O **adesivo transdérmico** e o **anel vaginal** são obrigatoriamente métodos combinados, pois contêm etinilestradiol associado a um progestagênio.",
+    "sub": []
+   }
+  ],
+  "distratores": [
+   {
+    "frase": "O anel vaginal e o adesivo transdérmico são métodos modernos compostos exclusivamente por progestagênios de terceira geração.",
+    "porque": "Ambos combinam um progestagênio ao etinilestradiol sistêmico para assegurar controle de ciclo e inibição ovulatória."
+   },
+   {
+    "frase": "O sistema intrauterino liberador de levonorgestrel (SIU-LNG) requer adição de estrogênio em sua haste para manter o endométrio atrófico.",
+    "porque": "O SIU-LNG possui apenas progestagênio sintético puro em seu reservatório de polidimetilsiloxano, agindo por atrofia endometrial local."
+   },
+   {
+    "frase": "As formulações orais apenas com progestagênio compartilham do mesmo risco de trombose venosa profunda que os anticoncepcionais orais combinados.",
+    "porque": "A elevação de fatores de coagulação e risco tromboembólico depende da fração estrogênica hepática, sendo os progestagênios isolados seguros nessa população."
+   }
+  ],
+  "fonte": "Williams Ginecologia, Cap. 5 (Contracepção) e Cap. 10 (Planejamento Familiar); Aula VAT2 · Contracepção"
+ },
+ "UTERO-PROVA05": {
+  "titulo": "Leiomiomatose Uterina — Ultrassonografia como exame de eleição universal",
+  "topicos": [
+   {
+    "rotulo": "Exame de primeira linha",
+    "texto": "A **ultrassonografia pélvica e transvaginal** é o exame de imagem primário, universal e de escolha inicial para o diagnóstico da leiomiomatose uterina.",
+    "sub": []
+   },
+   {
+    "rotulo": "Independência topográfica",
+    "texto": "Apresenta acurácia diagnóstica comprovada **independentemente da localização tumoral**, mapeando nódulos subserosos, intramurais ou submucosos.",
+    "sub": []
+   },
+   {
+    "rotulo": "Padrão acústico típico",
+    "texto": "Caracteriza-se pela imagem de **massa miometrial circunscrita e hipoecoica**, com atenuação acústica em feixe posterior e vascularização ao Doppler periférico.",
+    "sub": []
+   },
+   {
+    "rotulo": "Papel das modalidades complementares",
+    "texto": "A **histerossonografia** e a **ressonância magnética** atuam como ferramentas secundárias em nódulos submucosos complexos ou úteros volumosos.",
+    "sub": []
+   }
+  ],
+  "distratores": [
+   {
+    "frase": "A ressonância magnética de pelve é recomendada universalmente como primeiro exame de imagem para rastreamento de miomas uterinos.",
+    "porque": "Embora tenha alta precisão anatômica, a RM tem custo elevado e disponibilidade limitada, reservando-se a casos duvidosos ou pré-operatório complexo."
+   },
+   {
+    "frase": "A histeroscopia diagnóstica é o exame mandatório para definir o diagnóstico inicial de leiomiomas subserosos e intramurais.",
+    "porque": "A histeroscopia visualiza estritamente a cavidade endometrial, sendo completamente incapaz de avaliar nódulos intramurais sem relevo ou subserosos."
+   },
+   {
+    "frase": "O diagnóstico por imagem da leiomiomatose dispensa a ultrassonografia quando o exame físico bimanual detecta aumento do volume uterino.",
+    "porque": "O aumento uterino ao toque bimanual exige ultrassonografia para excluir massas anexiais, gestação e mensurar objetivamente número e tamanho dos nódulos."
+   }
+  ],
+  "fonte": "Williams Ginecologia, Cap. 2 (Técnicas de Imagem) e Cap. 9 (Leiomiomas Uterinos); Aula VAT2 · Leiomiomatose uterina"
+ },
+ "CLIMAT-PROVA04": {
+  "titulo": "Climatério — Diagnóstico laboratorial de insuficiência ovariana",
+  "topicos": [
+   {
+    "rotulo": "Marcador suficiente",
+    "texto": "A **dosagem sérica de FSH** é o exame laboratorial suficiente e de escolha para documentar a perda da função folicular ovariana.",
+    "sub": []
+   },
+   {
+    "rotulo": "Critério de confirmação",
+    "texto": "Na **insuficiência ovariana prematura (IOP)**, exige-se **duas dosagens de FSH > 40 mUI/mL** com intervalo mínimo de **30 a 45 dias** para confirmação diagnóstica.",
+    "sub": []
+   },
+   {
+    "rotulo": "Mecanismo endócrino",
+    "texto": "A perda folicular elimina o feedback negativo sobre a adeno-hipófise, configurando o **hipogonadismo hipergonadotrófico** caracterizado por **gonadotrofinas elevadas (FSH e LH)** e **estradiol baixo (< 20 pg/mL)**.",
+    "sub": []
+   },
+   {
+    "rotulo": "Marcadores precoces vs. rotina",
+    "texto": "O **hormônio antimülleriano (AMH)** e a **inibina B** sofrem declínio precoce com a depleção da reserva ovariana, mas o FSH permanece como o parâmetro clássico definitivo de falência gonadal.",
+    "sub": []
+   }
+  ],
+  "distratores": [
+   {
+    "frase": "A dosagem de estradiol isolada é o exame de escolha suficiente para confirmar a perda da função ovariana.",
+    "porque": "O **estradiol pode oscilar de forma errática** durante a transição menopáusica e não serve isoladamente para selar o diagnóstico."
+   },
+   {
+    "frase": "Uma dosagem única de FSH acima de 25 mUI/mL é suficiente para diagnosticar insuficiência ovariana prematura.",
+    "porque": "Devido às flutuações transitórias do eixo, a confirmação de IOP exige **duas dosagens com intervalo mínimo de 1 mês** com valores caracteristicamente **> 40 mUI/mL**."
+   },
+   {
+    "frase": "O aumento isolado de LH precede a elevação do FSH na falência folicular.",
+    "porque": "O **FSH é o primeiro hormônio a se elevar**, decorrente da queda inicial da **inibina B** secretada pelos folículos antrais."
+   }
+  ],
+  "fonte": "Aula VAT2 · Climatério e menopausa / Williams Ginecologia, Cap. 21 e 16"
+ },
+ "UTERO-PROVA09": {
+  "titulo": "Adenomiose — Diagnóstico por imagem e acurácia",
+  "topicos": [
+   {
+    "rotulo": "Método de maior acurácia",
+    "texto": "A **ressonância magnética (RM) de pelve** é o exame de imagem não invasivo de **maior acurácia diagnóstica**, com sensibilidade de 88% a 93% e alta reprodutibilidade.",
+    "sub": []
+   },
+   {
+    "rotulo": "Achado patognomônico na RM",
+    "texto": "O sinal mais fidedigno é o **espessamento da zona juncional miometrial ≥ 12 mm** em sequências ponderadas em T2, associado a áreas pontilhadas de hipersinal (glândulas ectópicas).",
+    "sub": []
+   },
+   {
+    "rotulo": "Papel da ultrassonografia",
+    "texto": "A **ultrassonografia transvaginal (USTV)** é a **primeira linha** de investigação por seu baixo custo e acessibilidade, mas apresenta como desvantagem ser **examinador-dependente**.",
+    "sub": []
+   },
+   {
+    "rotulo": "Diferenciação com leiomioma",
+    "texto": "A RM é o método ideal para diferenciar **adenomiomas focais** de **leiomiomas intramurais**, pois os leiomiomas exibem limites nítidos e pseudocápsula fibrosa.",
+    "sub": []
+   }
+  ],
+  "distratores": [
+   {
+    "frase": "A ultrassonografia transvaginal supera a ressonância magnética na diferenciação entre adenomiose focal e leiomioma.",
+    "porque": "A **diferenciação entre adenomioma e leiomioma é uma das principais limitações da USTV**, sendo a RM superior pela alta resolução de tecidos moles."
+   },
+   {
+    "frase": "A histeroscopia diagnóstica é o exame de imagem mais acurado para confirmar adenomiose em qualquer topografia.",
+    "porque": "A histeroscopia visualiza apenas a **superfície endocavitária**, sendo incapaz de avaliar adequadamente o **miométrio médio e externo**."
+   },
+   {
+    "frase": "A tomografia computadorizada da pelve é o exame de imagem de escolha para medir a espessura da zona juncional uterina.",
+    "porque": "A TC possui **baixo contraste para tecidos moles pélvicos** e não distingue as camadas miometriais."
+   }
+  ],
+  "fonte": "Aula VAT2 · Adenomiose / Williams Ginecologia, Cap. 2 e 9"
+ },
+ "PCONTRA-PROVA05": {
+  "titulo": "Contracepção — Eficácia contraceptiva e LARCs (Índice de Pearl)",
+  "topicos": [
+   {
+    "rotulo": "Método de maior eficácia global",
+    "texto": "O **implante subdérmico de etonogestrel (68 mg)** apresenta o **menor Índice de Pearl do mundo** (0,05 gestações por 100 mulheres-ano) tanto no uso habitual quanto no uso perfeito.",
+    "sub": []
+   },
+   {
+    "rotulo": "Superioridade sobre a laqueadura",
+    "texto": "Sua eficácia em uso típico supera a **esterilização cirúrgica feminina (0,5 falhas por 100 mulheres-ano)**, que pode apresentar falhas técnicas precoces ou recanalização tardia.",
+    "sub": []
+   },
+   {
+    "rotulo": "Conceito de LARC",
+    "texto": "Classifica-se como **método reversível de longa duração (LARC)**, cuja taxa de falha é inferior a 1% ao ano por **eliminar a dependência da adesão, memória ou disciplina** da usuária.",
+    "sub": []
+   },
+   {
+    "rotulo": "Mecanismo farmacológico",
+    "texto": "Atua pela liberação contínua de progestagênio por até **3 anos**, promovendo **supressão consistente da ovulação**, espessamento do **muco cervical** e atrofia endometrial.",
+    "sub": []
+   }
+  ],
+  "distratores": [
+   {
+    "frase": "A laqueadura tubária bilateral é o método contraceptivo que ostenta o menor Índice de Pearl no uso típico.",
+    "porque": "A laqueadura possui Índice de Pearl em uso típico de **0,5**, enquanto o **implante de etonogestrel registra 0,05**."
+   },
+   {
+    "frase": "O Índice de Pearl dos métodos LARC diverge substancialmente entre o uso perfeito e o uso habitual.",
+    "porque": "Por serem métodos fixos e independentes do comportamento da usuária, o **uso habitual dos LARCs é praticamente idêntico ao uso perfeito**."
+   },
+   {
+    "frase": "Os contraceptivos orais combinados apresentam eficácia comparável aos implantes subdérmicos na rotina populacional.",
+    "porque": "O uso habitual dos contraceptivos orais registra cerca de **9 gestações por 100 mulheres-ano** em decorrência de esquecimentos e erros de tomada."
+   }
+  ],
+  "fonte": "Aula VAT2 · Contracepção / Berek & Novak Tratado de Ginecologia, Cap. 10"
+ },
+ "UTERO-PROVA07": {
+  "titulo": "Adenomiose — Fatores de risco e fisiopatologia",
+  "topicos": [
+   {
+    "rotulo": "Trauma miometrial prévio",
+    "texto": "A história de **cirurgias uterinas prévias** (cesarianas, miomectomias) e **abortamentos com curetagem** constitui fator de risco determinante ao romper a barreira da zona juncional.",
+    "sub": []
+   },
+   {
+    "rotulo": "Perfil epidemiológico",
+    "texto": "Atinge predominantemente mulheres entre **40 e 50 anos**, **multíparas**, com história de **menarca precoce** e ciclos menstruais curtos.",
+    "sub": []
+   },
+   {
+    "rotulo": "Fisiopatologia da invasão",
+    "texto": "A teoria mais aceita baseia-se na **invaginação da camada endometrial basal** para o interior do miométrio, facilitada pela ausência fisiológica de uma camada submucosa interveniente.",
+    "sub": []
+   },
+   {
+    "rotulo": "Microambiente tecidual",
+    "texto": "O tecido adenomiótico expressa **aromatase local** e resistência à progesterona, associando-se clinicamente a **menorragia crônica** e dismenorreia por aumento de prostaglandinas e vascularização anormal.",
+    "sub": []
+   }
+  ],
+  "distratores": [
+   {
+    "frase": "A nuliparidade é o principal fator demográfico associado à gênese e proliferação da adenomiose.",
+    "porque": "Cerca de **80% a 90% dos casos de adenomiose ocorrem em mulheres multíparas**, sendo a paridade um clássico fator predisponente."
+   },
+   {
+    "frase": "O mecanismo fisiopatológico primário da adenomiose é o refluxo transtubário retrógrado de fragmentos endometriais descamados.",
+    "porque": "A menstruação retrógrada com implante peritoneal é a teoria etiológica da **endometriose externa**, e não da adenomiose (invasão direta da camada basal)."
+   },
+   {
+    "frase": "A ocorrência de adenomiose é estimulada primariamente pelo hipoestrogenismo profundo da senectude.",
+    "porque": "A adenomiose é uma afecção **estrogênio-dependente** que se desenvolve nos anos reprodutivos e **regride fisiologicamente após a menopausa**."
+   }
+  ],
+  "fonte": "Aula VAT2 · Adenomiose / Williams Ginecologia, Cap. 9"
+ },
+ "CLIMAT-PROVA03": {
+  "titulo": "Climatério — Fisiologia hormonal do climatério e da pós-menopausa",
+  "topicos": [
+   {
+    "rotulo": "Comportamento das gonadotrofinas",
+    "texto": "O esgotamento folicular extingue o feedback negativo, provocando elevação contínua e expressiva de **FSH e LH** para níveis cerca de **quatro vezes maiores** que no período fértil.",
+    "sub": []
+   },
+   {
+    "rotulo": "Esteroides sexuais ovarianos",
+    "texto": "O ovário senescente cessa a foliculogênese cíclica, acarretando **queda severa do estradiol (< 20 pg/mL)** e ausência definitiva de produção de progesterona por **anovulação crônica**.",
+    "sub": []
+   },
+   {
+    "rotulo": "Estrogênio circulante predominante",
+    "texto": "A **estrona (E1)** substitui o estradiol como o principal estrogênio na pós-menopausa, resultante da **conversão periférica (aromatização)** da androstenediona no **tecido adiposo**.",
+    "sub": []
+   },
+   {
+    "rotulo": "Deflagração da transição",
+    "texto": "A **queda precoce da inibina B** sintetizada pelos folículos em crescimento é o evento primário responsável pelo **aumento isolado inicial do FSH** na transição menopáusica.",
+    "sub": []
+   }
+  ],
+  "distratores": [
+   {
+    "frase": "O estradiol permanece como a fração estrogênica biologicamente predominante no plasma durante a pós-menopausa.",
+    "porque": "Na pós-menopausa, a concentração de **estrona supera com folga a de estradiol** devido à aromatização periférica extragonadal."
+   },
+   {
+    "frase": "Os níveis plasmáticos de FSH e LH sofrem queda progressiva após a cessação das menstruações.",
+    "porque": "Ocorre **hipogonadismo hipergonadotrófico**: sem o freio estrogênico e das inibinas, as gonadotrofinas permanecem **acentuadamente elevadas**."
+   },
+   {
+    "frase": "A síntese de estrona após a menopausa decorre da secreção direta do estroma ovariano hiperestimulado.",
+    "porque": "A estrona não é secretada de forma direta relevante pelo ovário, mas sintetizada no **tecido adiposo periférico** a partir da androstenediona suprarrenal e ovariana."
+   }
+  ],
+  "fonte": "Aula VAT2 · Climatério e menopausa / Williams Ginecologia, Cap. 21"
+ },
+ "UTERO-PROVA06": {
+  "titulo": "Leiomioma uterino — Manifestações clínicas e classificação FIGO",
+  "topicos": [
+   {
+    "rotulo": "Localização e sangramento",
+    "texto": "O **sangramento uterino anormal (menorragia)** é a queixa típica dos nódulos com proximidade à cavidade endometrial, sendo os **submucosos (FIGO 0, 1 e 2)** os de maior impacto hemorrágico.",
+    "sub": []
+   },
+   {
+    "rotulo": "Subtipos submucosos (FIGO)",
+    "texto": "A categorização baseia-se na extensão de penetração intramural e protrusão na cavidade uterina.",
+    "sub": [
+     {
+      "rotulo": "FIGO 0",
+      "texto": "Nódulo **totalmente intracavitário** e pedunculado, sem extensão para o miométrio.",
+      "sub": []
+     },
+     {
+      "rotulo": "FIGO 1",
+      "texto": "Nódulo submucoso com invasão intramural **menor que 50%**.",
+      "sub": []
+     },
+     {
+      "rotulo": "FIGO 2",
+      "texto": "Nódulo submucoso com extensão intramural **igual ou superior a 50%**.",
+      "sub": []
+     }
+    ]
+   },
+   {
+    "rotulo": "Mecanismo da perda volêmica",
+    "texto": "O aumento do fluxo menstrual decorre da ampliação da **área de superfície endometrial**, da **congestão vascular venosa** peritumoral e da liberação tecidual de **fatores angiogênicos (bFGF, VEGF)**.",
+    "sub": []
+   },
+   {
+    "rotulo": "Correlação anatômica",
+    "texto": "Mesmo nódulos submucosos pequenos provocam **anemia e sangramento excessivo**, diferentemente de nódulos intramurais puros (FIGO 4) ou subserosos (FIGO 6 e 7).",
+    "sub": []
+   }
+  ],
+  "distratores": [
+   {
+    "frase": "Os nódulos subserosos FIGO 6 e 7 são os que exibem maior correlação com menorragia refratária e anemia.",
+    "porque": "Nódulos subserosos crescem em direção à cavidade peritoneal e causam preferencialmente **sintomas compressivos e dor**, não sangramento."
+   },
+   {
+    "frase": "A categoria FIGO 2 define um nódulo totalmente intramural que preserva a integridade da cavidade endometrial.",
+    "porque": "O mioma **FIGO 2 tem contato submucoso obrigatório**, caracterizando-se por invasão intramural ≥ 50% projetando-se no endométrio."
+   },
+   {
+    "frase": "O volume uterino global é um preditor de sangramento mais confiável do que a classificação submucosa do leiomioma.",
+    "porque": "A **relação do nódulo com a cavidade endometrial (submucoso)** é o determinante clínico primordial de sangramento uterino anormal, independentemente do tamanho uterino."
+   }
+  ],
+  "fonte": "Aula VAT2 · Leiomiomatose uterina / Williams Ginecologia, Cap. 9"
+ },
+ "VULVO-PROVA05": {
+  "titulo": "Tricomoníase — Manifestações clínicas e diagnóstico",
+  "topicos": [
+   {
+    "rotulo": "Aspecto clássico do corrimento",
+    "texto": "Caracteriza-se por secreção vaginal abundante, de coloração **amarelo-esverdeada**, consistência fluida e tipicamente **bolhosa**, com odor desagradável.",
+    "sub": []
+   },
+   {
+    "rotulo": "Sintomas vulvares e urinários",
+    "texto": "Cursa com intenso **prurido**, **ardência genital**, **disúria** e dispareunia, acompanhados de hiperemia e edema vulvovaginal evidente.",
+    "sub": []
+   },
+   {
+    "rotulo": "Sinal colposcópico patognomônico",
+    "texto": "A ectocérvice pode exibir o **colo em framboesa (ou morango)**, denominado **colpite tigroide**, resultante de micropetéquias e dilatações vasculares subepiteliais.",
+    "sub": []
+   },
+   {
+    "rotulo": "Microscopia e parâmetros físicos",
+    "texto": "O **pH vaginal é francamente alcalino (> 4,5)** e a bacterioscopia a fresco identifica o **protozoário flagelado com motilidade ativa** entre abundantes leucócitos.",
+    "sub": []
+   }
+  ],
+  "distratores": [
+   {
+    "frase": "O corrimento da tricomoníase é tipicamente inodoro, grumoso com aspecto de leite talhado e associado a pH vaginal menor que 4,5.",
+    "porque": "O corrimento em grumos aderentes associado a **pH ácido (< 4,5)** define a **candidíase vulvovaginal**."
+   },
+   {
+    "frase": "A tricomoníase caracteriza-se por ausência de reação inflamatória e preservação estrita da flora lactobacilar normal.",
+    "porque": "A afecção induz **intensa resposta inflamatória tecidual (vaginite)** com elevação importante do número de polimorfonucleares."
+   },
+   {
+    "frase": "O tratamento do parceiro sexual não é indicado por se tratar de proliferação de comensal do trato genital feminino.",
+    "porque": "O *Trichomonas vaginalis* é um agente de **infecção sexualmente transmissível (IST)**, sendo obrigatório o tratamento simultâneo das parcerias."
+   }
+  ],
+  "fonte": "Aula VAT2 · Infecções genitais e ISTs / Williams Ginecologia, Cap. 3"
+ },
+ "VULVO-PROVA04": {
+  "titulo": "Vaginose bacteriana — Microbiota e etiopatogenia",
+  "topicos": [
+   {
+    "rotulo": "Natureza disbiótica polimicrobiana",
+    "texto": "Não se trata de infecção invasiva monocausada, mas de uma **síndrome de disbiose ecológica** com substituição da flora vaginal nativa por um consórcio bacteriano.",
+    "sub": []
+   },
+   {
+    "rotulo": "Consórcio anaeróbio patogênico",
+    "texto": "Envolve o supercrescimento de anaeróbios facultativos e estritos com destaque para **Gardnerella vaginalis**, **Atopobium vaginae**, **Mobiluncus spp.** e espécies de *Prevotella*.",
+    "sub": []
+   },
+   {
+    "rotulo": "Perda do freio protetor",
+    "texto": "Ocorre depleção massiva de **Lactobacillus produtores de peróxido de hidrogênio (H2O2)**, reduzindo a acidez fisiológica e elevando o **pH vaginal (> 4,5)**.",
+    "sub": []
+   },
+   {
+    "rotulo": "Caráter não inflamatório",
+    "texto": "Define-se como uma **vaginose (e não vaginite)**, pois os microrganismos formam biofilme epitelial aderente sem provocar invasão tecidual ou resposta leucocitária significativa.",
+    "sub": []
+   }
+  ],
+  "distratores": [
+   {
+    "frase": "A vaginose bacteriana é uma infecção específica causada unicamente pela inoculação venérea de Gardnerella vaginalis.",
+    "porque": "A *Gardnerella* pode colonizar mulheres saudáveis e atua em conjunto com outros anaeróbios como **Atopobium** e **Mobiluncus** em um biofilme complexo."
+   },
+   {
+    "frase": "A bacterioscopia típica da vaginose bacteriana revela abundante infiltração de leucócitos polimorfonucleares na mucosa.",
+    "porque": "Por ser uma **vaginose**, há **ausência de leucocitose marcante**, observando-se células epiteliais recobertas por bactérias (*clue cells*)."
+   },
+   {
+    "frase": "O tratamento rotineiro do parceiro sexual masculino reduz de forma comprovada a taxa de recorrência da vaginose bacteriana.",
+    "porque": "Ensaios clínicos comprovam que o **tratamento da parceria sexual não altera a taxa de recidiva**, não sendo recomendado na rotina."
+   }
+  ],
+  "fonte": "Aula VAT2 · Infecções genitais e ISTs / Williams Ginecologia, Cap. 3"
+ },
+ "VULVO-PROVA08": {
+  "titulo": "Úlceras Genitais — Correlação etiológica e diagnóstico diferencial",
+  "topicos": [
+   {
+    "rotulo": "Sífilis primária (Treponema pallidum)",
+    "texto": "Manifesta-se classicamente como **cancro duro**, caracterizado por **úlcera única, indolor, de base endurecida, bordas elevadas e fundo limpo**, que surge após incubação média de 21 dias e cicatriza espontaneamente sem deixar cicatriz.",
+    "sub": []
+   },
+   {
+    "rotulo": "Cancro mole (Haemophilus ducreyi)",
+    "texto": "Cursa com **úlceras dolorosas, de base amolecida, contornos eritematosos e fundo purulento/sujo**, frequentemente **múltiplas** e associadas a **linfadenite inguinal satélite supurativa** (bubão com orifício único de drenagem).",
+    "sub": []
+   },
+   {
+    "rotulo": "Herpes genital (HSV-1 e HSV-2)",
+    "texto": "Doença crônica e recorrente que evolui na sequência clássica de **vesículas agrupadas sobre base eritematosa → úlceras rasas e dolorosas → crostas**, com pico de dor na fase ulcerada.",
+    "sub": []
+   },
+   {
+    "rotulo": "Outras úlceras por IST",
+    "texto": "Apresentam quadros clássicos com envolvimento tecidual e linfonodal específico.",
+    "sub": [
+     {
+      "rotulo": "Donovanose (Klebsiella granulomatis)",
+      "texto": "Caracterizada por **úlcera indolor, de fundo granuloso vermelho-vivo (tecido em carne viva), friável e de sangramento fácil**, que se autoinocula (**lesões em espelho**) e **não apresenta adenopatia regional**.",
+      "sub": []
+     },
+     {
+      "rotulo": "Linfogranuloma venéreo (Chlamydia trachomatis L1–L3)",
+      "texto": "Inicia-se por **lesão ulcerada fugaz e indolor**, tendo como marco principal a **linfadenopatia inguinal dolorosa subaguda que supura em múltiplos orifícios (bico de regador)**.",
+      "sub": []
+     }
+    ]
+   }
+  ],
+  "distratores": [
+   {
+    "frase": "O cancro duro da sífilis primária manifesta-se tipicamente como úlceras múltiplas, intensamente dolorosas e recobertas por exsudato purulento.",
+    "porque": "Essa descrição corresponde ao **cancro mole** (Haemophilus ducreyi); a úlcera sifilítica primária é tipicamente **única, indolor, com base endurecida e fundo limpo**."
+   },
+   {
+    "frase": "A donovanose apresenta-se com linfadenite inguinal satélite volumosa que evolui com supuração e formação de fístula cutânea.",
+    "porque": "A **donovanose cursa classicamente sem adenite**; o acometimento linfonodal supurativo é achado característico do **cancro mole** e do **linfogranuloma venéreo**."
+   },
+   {
+    "frase": "O herpes genital inicia-se como uma úlcera indolor e endurecida que se transforma posteriormente em vesículas purulentas.",
+    "porque": "A história natural do herpes genital se inicia com **vesículas agrupadas extremamente dolorosas** que se rompem formando **úlceras rasas**, nunca se apresentando como lesão endurecida ou indolor."
+   }
+  ],
+  "fonte": "Aula VAT2 · Infecções genitais e ISTs / Williams Ginecologia (2ª ed.), Cap. 3"
  }
 }
